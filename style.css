@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4fff5;
+    color: #333;
+}
+
+
+/* Navbar */
+
+.navbar {
+    background: #176b3a;
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 16px;
+}
+
+.navbar a:hover {
+    color: #b9f6ca;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient( rgba(0, 80, 30, 0.5), rgba(0, 80, 30, 0.5)), url("images/nursery.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content {
+    color: white;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2e8b57;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #145a32;
+}
+
+
+/* Container */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+.title {
+    text-align: center;
+    color: #176b3a;
+    margin-bottom: 30px;
+}
+
+
+/* Plant Cards */
+
+.plant-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.plant-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+}
+
+.plant-card:hover {
+    transform: translateY(-8px);
+}
+
+.plant-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.plant-info {
+    padding: 20px;
+}
+
+.plant-info h3 {
+    color: #176b3a;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #e67e22;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+
+/* Forms */
+
+.form-box {
+    width: 400px;
+    max-width: 90%;
+    margin: 60px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.form-box h2 {
+    text-align: center;
+    color: #176b3a;
+    margin-bottom: 25px;
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+.form-box button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: #176b3a;
+    color: white;
+}
+
+th,
+td {
+    padding: 14px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background: #f1fff4;
+}
+
+
+/* Footer */
+
+footer {
+    margin-top: 60px;
+    background: #176b3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
