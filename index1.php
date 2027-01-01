@@ -18,7 +18,7 @@
         <a href="plants.php">Plants</a>
         <a href="cart.php">Cart</a>
         <a href="login.php">Login</a>
-        <a href="register.php">Register</a>
+        <a href="Register.php">Register</a>
         <a href="logout.php">Logout</a>
     </div>
 
